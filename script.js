@@ -1,7 +1,7 @@
 const projects = [
   { judul: "Project 1", deskripsi: "Deskripsi project pertama saya." },
   { judul: "Project 2", deskripsi: "Deskripsi project kedua saya." },
-  { judul: "Project 3", deskripsi: "Deskripsi project ketiga saya." },
+  {judul: "Project 3", deskripsi: "Deskripsi project ketiga saya." },
   { judul: "Project 4", deskripsi: "Baru ditambah dari JS." }
 ];
 
