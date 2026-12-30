@@ -62,3 +62,15 @@ const profil = {
 console.log(profil.nama);
 console.log(profil.pekerjaan);
 console.log(profil.skills[2]);
+
+
+
+const tombol = document.querySelectorAll(".btn");
+
+tombol.forEach(function(btn) {
+  btn.addEventListener("click", function() {
+    const judul = btn.parentElement.querySelector("h3").textContent;
+    alert(`Kamu klik ${judul}`);
+    btn.textContent = "Sudah Diklik";
+  });
+});
